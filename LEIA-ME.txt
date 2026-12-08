@@ -1,0 +1,24 @@
+ENTRE LINHAS E SEGREDOS
+
+Como executar:
+1. Extraia todos os arquivos para a mesma pasta.
+2. Abra o terminal nessa pasta.
+3. Execute: python main.py
+
+Não precisa instalar bibliotecas externas. sqlite3 e json já acompanham o Python.
+
+Arquivos:
+- main.py: menu principal.
+- jogo.py: funcionamento do jogo.
+- database.py: banco de dados SQLite.
+- historia.py: leitura e exportação de JSON.
+- historia.json: cenas, textos e opções.
+
+O banco jogo.db e os históricos historico_ID.json são criados automaticamente.
+
+Conteúdos:
+- Banco de dados: tabelas jogadores, progresso, escolhas e pistas.
+- Laços: while nos menus e no jogo; for para percorrer opções e registros.
+- Funções: cadastro, consulta, atualização, jogo e exportação.
+- Módulos: arquivos Python separados por responsabilidade.
+- JSON: história carregada de historia.json e histórico exportado em JSON.

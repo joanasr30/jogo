@@ -1,0 +1,174 @@
+{
+    "inicio": {
+        "titulo": "O desaparecimento",
+        "texto": "Helena Duarte, uma escritora famosa, desapareceu. Clara Mendes foi contratada para investigar a casa e seus documentos.",
+        "opcoes": [
+            {
+                "texto": "Investigar o escritório",
+                "destino": "escritorio",
+                "pista": "carta"
+            },
+            {
+                "texto": "Conversar com Arthur",
+                "destino": "arthur",
+                "pista": "versao_arthur"
+            },
+            {
+                "texto": "Procurar Isabela",
+                "destino": "isabela",
+                "pista": "segredo_familiar"
+            }
+        ]
+    },
+    "escritorio": {
+        "titulo": "O escritório",
+        "texto": "Clara encontra uma carta escondida: 'Não confie na primeira versão'.",
+        "opcoes": [
+            {
+                "texto": "Mostrar a carta para Arthur",
+                "destino": "confronto",
+                "pista": "carta_revelada"
+            },
+            {
+                "texto": "Analisar os manuscritos",
+                "destino": "manuscritos",
+                "pista": "manuscrito"
+            }
+        ]
+    },
+    "arthur": {
+        "titulo": "A versão de Arthur",
+        "texto": "Arthur afirma que Helena estava preocupada, mas evita explicar o motivo.",
+        "opcoes": [
+            {
+                "texto": "Questionar a contradição",
+                "destino": "confronto",
+                "pista": "contradicao"
+            },
+            {
+                "texto": "Procurar Isabela",
+                "destino": "isabela",
+                "pista": "desconfianca"
+            }
+        ]
+    },
+    "isabela": {
+        "titulo": "A irmã",
+        "texto": "Isabela conta que Helena guardava cópias de todos os seus manuscritos.",
+        "opcoes": [
+            {
+                "texto": "Perguntar quem tinha acesso à casa",
+                "destino": "acesso",
+                "pista": "acesso"
+            },
+            {
+                "texto": "Perguntar sobre os manuscritos",
+                "destino": "manuscritos",
+                "pista": "manuscrito"
+            }
+        ]
+    },
+    "confronto": {
+        "titulo": "Uma resposta estranha",
+        "texto": "Arthur muda sua versão e admite que discutiu com Helena.",
+        "opcoes": [
+            {
+                "texto": "Investigar os manuscritos",
+                "destino": "manuscritos",
+                "pista": "discussao"
+            },
+            {
+                "texto": "Voltar ao escritório",
+                "destino": "escritorio",
+                "pista": "retorno"
+            }
+        ]
+    },
+    "manuscritos": {
+        "titulo": "As páginas escondidas",
+        "texto": "Clara encontra páginas que não aparecem na versão publicada do último livro de Helena.",
+        "opcoes": [
+            {
+                "texto": "Comparar as páginas com a carta",
+                "destino": "comparacao",
+                "pista": "paginas"
+            },
+            {
+                "texto": "Levar as páginas para Isabela",
+                "destino": "isabela",
+                "pista": "paginas_compartilhadas"
+            }
+        ]
+    },
+    "acesso": {
+        "titulo": "Quem tinha a chave?",
+        "texto": "Isabela revela que Miguel Ferraz, editor de Helena, tinha uma cópia da chave.",
+        "opcoes": [
+            {
+                "texto": "Procurar Miguel",
+                "destino": "miguel",
+                "pista": "chave_miguel"
+            },
+            {
+                "texto": "Confrontar Arthur",
+                "destino": "confronto",
+                "pista": "omissao_arthur"
+            }
+        ]
+    },
+    "miguel": {
+        "titulo": "O editor",
+        "texto": "Miguel confirma que esteve na casa e entrega uma anotação encontrada junto aos manuscritos.",
+        "opcoes": [
+            {
+                "texto": "Ler a anotação",
+                "destino": "comparacao",
+                "pista": "anotacao"
+            },
+            {
+                "texto": "Questionar Miguel",
+                "destino": "final_miguel",
+                "pista": "silencio_miguel"
+            }
+        ]
+    },
+    "comparacao": {
+        "titulo": "Duas versões",
+        "texto": "Clara percebe que carta, manuscritos e anotação foram alterados em momentos diferentes.",
+        "opcoes": [
+            {
+                "texto": "Apresentar as descobertas a Arthur",
+                "destino": "final_arthur",
+                "pista": "provas_arthur"
+            },
+            {
+                "texto": "Apresentar as descobertas a Isabela",
+                "destino": "final_isabela",
+                "pista": "provas_isabela"
+            },
+            {
+                "texto": "Confrontar Miguel",
+                "destino": "final_miguel",
+                "pista": "provas_miguel"
+            }
+        ]
+    },
+    "final_arthur": {
+        "titulo": "Final: A versão do marido",
+        "texto": "Arthur admite que escondeu a discussão, mas nega ter alterado os documentos. Clara ainda não sabe se ele conhece o paradeiro de Helena.",
+        "opcoes": [],
+        "final": true
+    },
+    "final_isabela": {
+        "titulo": "Final: O segredo da família",
+        "texto": "Isabela revela que Helena planejava abandonar a vida pública. Clara encontra uma pista de que Helena pode ter preparado o próprio desaparecimento.",
+        "opcoes": [],
+        "final": true
+    },
+    "final_miguel": {
+        "titulo": "Final: O editor",
+        "texto": "Miguel confessa que retirou páginas dos manuscritos a pedido de Helena, mas não explica por que guardou a anotação.",
+        "opcoes": [],
+        "final": true
+    }
+}
